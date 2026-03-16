@@ -1,0 +1,101 @@
+2026-03-12 13:37:37,960 - INFO - Iniciando ingesta masiva: 4 archivos encontrados.
+2026-03-12 13:37:37,961 - INFO - --- PROCESANDO: cardiologia-fundamental.pdf ---
+2026-03-12 13:37:38,318 - INFO - Dividido en 826 trozos.
+2026-03-12 13:38:14,751 - INFO - Índice FAISS guardado exitosamente en: cardiologia-fundamental.pdf
+2026-03-12 13:38:14,752 - INFO - --- PROCESANDO: ManualCD2aEdicionMIRIMPRENTA-compressed.pdf ---
+2026-03-12 13:38:15,319 - INFO - Dividido en 1449 trozos.
+2026-03-12 13:39:23,173 - INFO - Índice FAISS guardado exitosamente en: ManualCD2aEdicionMIRIMPRENTA-compressed.pdf
+2026-03-12 13:39:23,174 - INFO - --- PROCESANDO: 2007-sec-monografia-residentes.pdf ---
+2026-03-12 13:39:23,294 - INFO - Dividido en 382 trozos.
+2026-03-12 13:39:39,259 - INFO - Índice FAISS guardado exitosamente en: 2007-sec-monografia-residentes.pdf
+2026-03-12 13:39:39,260 - INFO - --- PROCESANDO: Manual-de-Conducta-y-Terapeutica-Cardiovascular-booksmedicos.org.pdf ---
+2026-03-12 13:39:42,142 - INFO - Dividido en 6388 trozos.
+2026-03-12 13:44:16,898 - INFO - Índice FAISS guardado exitosamente en: Manual-de-Conducta-y-Terapeutica-Cardiovascular-booksmedicos.org.pdf
+2026-03-12 13:47:02,733 - INFO - Iniciando ingesta masiva: 4 archivos encontrados.
+2026-03-12 13:47:02,733 - INFO - --- PROCESANDO: cardiologia-fundamental.pdf ---
+2026-03-12 13:47:38,609 - INFO - Creado nuevo índice FAISS centralizado.
+2026-03-12 13:47:38,615 - INFO - --- PROCESANDO: ManualCD2aEdicionMIRIMPRENTA-compressed.pdf ---
+2026-03-12 13:48:46,635 - INFO - Añadidos 1449 chunks al índice existente.
+2026-03-12 13:48:46,666 - INFO - --- PROCESANDO: 2007-sec-monografia-residentes.pdf ---
+2026-03-12 13:49:02,497 - INFO - Añadidos 382 chunks al índice existente.
+2026-03-12 13:49:02,518 - INFO - --- PROCESANDO: Manual-de-Conducta-y-Terapeutica-Cardiovascular-booksmedicos.org.pdf ---
+2026-03-12 13:53:31,955 - INFO - Añadidos 6388 chunks al índice existente.
+2026-03-12 13:53:32,107 - INFO - ✅ Ingesta masiva completada en el índice central.
+2026-03-13 12:22:09,441 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-03-13 12:23:12,396 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-03-13 12:24:27,758 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-03-13 12:28:48,010 - INFO - Iniciando ingesta masiva: 4 archivos encontrados.
+2026-03-13 12:28:48,011 - INFO - --- PROCESANDO: cardiologia-fundamental.pdf ---
+2026-03-13 12:28:48,375 - ERROR - Error al actualizar FAISS: Error raised by inference endpoint: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/embeddings (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 61] Connection refused"))
+2026-03-13 12:28:48,375 - INFO - --- PROCESANDO: ManualCD2aEdicionMIRIMPRENTA-compressed.pdf ---
+2026-03-13 12:28:48,922 - ERROR - Error al actualizar FAISS: Error raised by inference endpoint: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/embeddings (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 61] Connection refused"))
+2026-03-13 12:28:48,922 - INFO - --- PROCESANDO: 2007-sec-monografia-residentes.pdf ---
+2026-03-13 12:28:49,041 - ERROR - Error al actualizar FAISS: Error raised by inference endpoint: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/embeddings (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 61] Connection refused"))
+2026-03-13 12:28:49,041 - INFO - --- PROCESANDO: Manual-de-Conducta-y-Terapeutica-Cardiovascular-booksmedicos.org.pdf ---
+2026-03-13 12:28:51,956 - ERROR - Error al actualizar FAISS: Error raised by inference endpoint: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/embeddings (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 61] Connection refused"))
+2026-03-13 12:28:51,956 - INFO - Ingesta masiva completada en el índice central.
+2026-03-13 12:29:06,621 - INFO - Iniciando ingesta masiva: 4 archivos encontrados.
+2026-03-13 12:29:06,621 - INFO - --- PROCESANDO: cardiologia-fundamental.pdf ---
+2026-03-13 12:29:08,074 - ERROR - Error al actualizar FAISS: Error raised by inference API HTTP code: 500, {"error":"the input length exceeds the context length"}
+2026-03-13 12:29:08,075 - INFO - --- PROCESANDO: ManualCD2aEdicionMIRIMPRENTA-compressed.pdf ---
+2026-03-13 12:29:09,126 - ERROR - Error al actualizar FAISS: Error raised by inference API HTTP code: 500, {"error":"the input length exceeds the context length"}
+2026-03-13 12:29:09,128 - INFO - --- PROCESANDO: 2007-sec-monografia-residentes.pdf ---
+2026-03-13 12:29:21,726 - INFO - Creado nuevo índice FAISS centralizado.
+2026-03-13 12:29:21,730 - INFO - --- PROCESANDO: Manual-de-Conducta-y-Terapeutica-Cardiovascular-booksmedicos.org.pdf ---
+2026-03-13 12:29:26,088 - ERROR - Error al actualizar FAISS: Error raised by inference API HTTP code: 500, {"error":"the input length exceeds the context length"}
+2026-03-13 12:29:26,091 - INFO - Ingesta masiva completada en el índice central.
+2026-03-13 12:33:02,545 - INFO - Iniciando ingesta masiva: 4 archivos encontrados.
+2026-03-13 12:33:02,546 - INFO - --- PROCESANDO: cardiologia-fundamental.pdf ---
+2026-03-13 12:33:36,595 - INFO - Creado nuevo índice FAISS centralizado.
+2026-03-13 12:33:36,598 - INFO - --- PROCESANDO: ManualCD2aEdicionMIRIMPRENTA-compressed.pdf ---
+2026-03-13 12:34:42,739 - INFO - Añadidos 1265 chunks al índice existente.
+2026-03-13 12:34:42,746 - INFO - --- PROCESANDO: 2007-sec-monografia-residentes.pdf ---
+2026-03-13 12:34:58,220 - INFO - Añadidos 335 chunks al índice existente.
+2026-03-13 12:34:58,241 - INFO - --- PROCESANDO: Manual-de-Conducta-y-Terapeutica-Cardiovascular-booksmedicos.org.pdf ---
+2026-03-13 12:39:44,445 - INFO - Añadidos 5707 chunks al índice existente.
+2026-03-13 12:39:44,539 - INFO - Ingesta masiva completada en el índice central.
+2026-03-13 12:39:55,154 - INFO - Índice FAISS ya existe. Saltando ingesta masiva.
+2026-03-13 12:40:02,734 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-03-13 12:48:13,460 - INFO - --- PROCESANDO: cardiologia-fundamental.pdf ---
+2026-03-13 12:48:15,327 - ERROR - Error al actualizar FAISS: Error raised by inference API HTTP code: 500, {"error":"the input length exceeds the context length"}
+2026-03-13 12:48:15,329 - INFO - ✅ cardiologia-fundamental.pdf indexado correctamente.
+2026-03-13 12:48:15,329 - INFO - --- PROCESANDO: ManualCD2aEdicionMIRIMPRENTA-compressed.pdf ---
+2026-03-13 12:48:16,260 - ERROR - Error al actualizar FAISS: Error raised by inference API HTTP code: 500, {"error":"the input length exceeds the context length"}
+2026-03-13 12:48:16,261 - INFO - ✅ ManualCD2aEdicionMIRIMPRENTA-compressed.pdf indexado correctamente.
+2026-03-13 12:48:16,261 - INFO - --- PROCESANDO: 2007-sec-monografia-residentes.pdf ---
+2026-03-13 12:50:35,465 - INFO - --- PROCESANDO: cardiologia-fundamental.pdf ---
+2026-03-13 12:51:10,375 - INFO - cardiologia-fundamental.pdf indexado correctamente.
+2026-03-13 12:51:10,376 - INFO - --- PROCESANDO: ManualCD2aEdicionMIRIMPRENTA-compressed.pdf ---
+2026-03-13 12:52:19,759 - INFO - ManualCD2aEdicionMIRIMPRENTA-compressed.pdf indexado correctamente.
+2026-03-13 12:52:19,760 - INFO - --- PROCESANDO: 2007-sec-monografia-residentes.pdf ---
+2026-03-13 12:52:34,347 - INFO - 2007-sec-monografia-residentes.pdf indexado correctamente.
+2026-03-13 12:52:34,347 - INFO - --- PROCESANDO: Manual-de-Conducta-y-Terapeutica-Cardiovascular-booksmedicos.org.pdf ---
+2026-03-13 12:56:55,179 - INFO - Manual-de-Conducta-y-Terapeutica-Cardiovascular-booksmedicos.org.pdf indexado correctamente.
+2026-03-13 12:57:01,700 - INFO - Índice FAISS ya existe. Saltando ingesta masiva.
+2026-03-13 12:57:09,315 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-03-13 13:00:25,697 - INFO - --- PROCESANDO: cardiologia-fundamental.pdf ---
+2026-03-13 13:00:26,058 - ERROR - Error al actualizar FAISS: Error raised by inference endpoint: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/embeddings (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 61] Connection refused"))
+2026-03-13 13:00:26,058 - INFO - cardiologia-fundamental.pdf indexado correctamente.
+2026-03-13 13:00:26,058 - INFO - --- PROCESANDO: ManualCD2aEdicionMIRIMPRENTA-compressed.pdf ---
+2026-03-13 13:00:26,626 - ERROR - Error al actualizar FAISS: Error raised by inference endpoint: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/embeddings (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 61] Connection refused"))
+2026-03-13 13:00:26,626 - INFO - ManualCD2aEdicionMIRIMPRENTA-compressed.pdf indexado correctamente.
+2026-03-13 13:00:26,626 - INFO - --- PROCESANDO: 2007-sec-monografia-residentes.pdf ---
+2026-03-13 13:00:26,754 - ERROR - Error al actualizar FAISS: Error raised by inference endpoint: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/embeddings (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 61] Connection refused"))
+2026-03-13 13:00:26,754 - INFO - 2007-sec-monografia-residentes.pdf indexado correctamente.
+2026-03-13 13:00:26,754 - INFO - --- PROCESANDO: Manual-de-Conducta-y-Terapeutica-Cardiovascular-booksmedicos.org.pdf ---
+2026-03-13 13:00:29,742 - ERROR - Error al actualizar FAISS: Error raised by inference endpoint: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/embeddings (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 61] Connection refused"))
+2026-03-13 13:00:29,742 - INFO - Manual-de-Conducta-y-Terapeutica-Cardiovascular-booksmedicos.org.pdf indexado correctamente.
+2026-03-13 13:00:38,693 - INFO - --- PROCESANDO: cardiologia-fundamental.pdf ---
+2026-03-13 13:01:09,572 - INFO - cardiologia-fundamental.pdf indexado correctamente.
+2026-03-13 13:01:09,572 - INFO - --- PROCESANDO: ManualCD2aEdicionMIRIMPRENTA-compressed.pdf ---
+2026-03-13 13:02:10,917 - INFO - ManualCD2aEdicionMIRIMPRENTA-compressed.pdf indexado correctamente.
+2026-03-13 13:02:10,917 - INFO - --- PROCESANDO: 2007-sec-monografia-residentes.pdf ---
+2026-03-13 13:02:23,884 - INFO - 2007-sec-monografia-residentes.pdf indexado correctamente.
+2026-03-13 13:02:23,884 - INFO - --- PROCESANDO: Manual-de-Conducta-y-Terapeutica-Cardiovascular-booksmedicos.org.pdf ---
+2026-03-13 13:06:11,877 - INFO - Manual-de-Conducta-y-Terapeutica-Cardiovascular-booksmedicos.org.pdf indexado correctamente.
+2026-03-13 13:06:15,142 - INFO - Índice FAISS ya existe. Saltando ingesta masiva.
+2026-03-13 13:06:22,822 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-03-16 11:39:43,325 - INFO - Índice FAISS ya existe. Saltando ingesta masiva.
+2026-03-16 11:39:43,374 - ERROR - Error en RAG Chain: Error raised by inference endpoint: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/embeddings (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 61] Connection refused"))
+2026-03-16 11:39:58,713 - INFO - Índice FAISS ya existe. Saltando ingesta masiva.
+2026-03-16 11:40:09,976 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"

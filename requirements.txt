@@ -1,0 +1,9 @@
+PyMuPDF
+langchain 
+langchain-community 
+langchain-core
+langchain_text_splitters
+langchain-ollama
+cython
+faiss-cpu
+
