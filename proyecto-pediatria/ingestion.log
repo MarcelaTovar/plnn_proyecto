@@ -1,0 +1,10 @@
+2026-03-17 13:04:06,577 - INFO - --- PROCESANDO: Nelson-essentials-of-pediatrics.pdf ---
+2026-03-17 13:10:26,039 - INFO - Nelson-essentials-of-pediatrics.pdf indexado correctamente.
+2026-03-17 13:10:26,040 - INFO - --- PROCESANDO: Ghai-Essential-Pediatrics-8th (1).pdf ---
+2026-03-17 13:16:07,335 - INFO - Ghai-Essential-Pediatrics-8th (1).pdf indexado correctamente.
+2026-03-17 13:16:07,336 - INFO - --- PROCESANDO: paediatrics_and_child_health_pdfdrive_.pdf ---
+2026-03-17 13:18:13,565 - INFO - paediatrics_and_child_health_pdfdrive_.pdf indexado correctamente.
+2026-03-17 13:18:13,565 - INFO - --- PROCESANDO: pocket_booklet_hospital_care_0.pdf ---
+2026-03-17 13:19:06,427 - INFO - pocket_booklet_hospital_care_0.pdf indexado correctamente.
+2026-03-17 13:19:47,648 - INFO - Índice FAISS ya existe. Saltando ingesta masiva.
+2026-03-17 13:19:57,509 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"

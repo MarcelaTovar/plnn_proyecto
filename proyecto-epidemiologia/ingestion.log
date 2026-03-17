@@ -1,0 +1,10 @@
+2026-03-17 13:21:06,130 - INFO - --- PROCESANDO: Foundations of Epidemiology.pdf ---
+2026-03-17 13:21:12,206 - INFO - Foundations of Epidemiology.pdf indexado correctamente.
+2026-03-17 13:21:12,206 - INFO - --- PROCESANDO: Libro1.pdf ---
+2026-03-17 13:21:16,911 - INFO - Libro1.pdf indexado correctamente.
+2026-03-17 13:21:16,911 - INFO - --- PROCESANDO: Libro3.pdf ---
+2026-03-17 13:22:13,696 - INFO - Libro3.pdf indexado correctamente.
+2026-03-17 13:22:13,697 - INFO - --- PROCESANDO: Libro2.pdf ---
+2026-03-17 13:22:47,747 - INFO - Libro2.pdf indexado correctamente.
+2026-03-17 13:24:38,593 - INFO - Índice FAISS ya existe. Saltando ingesta masiva.
+2026-03-17 13:24:44,946 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
